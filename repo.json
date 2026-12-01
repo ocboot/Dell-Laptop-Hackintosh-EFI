@@ -1,0 +1,28 @@
+{
+  "repo": "Dell-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Dell Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell Laptop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "dell"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Dell/G15 5515",
+      "slug": "dell-g15-5515-efi",
+      "title_en": "Dell G15 5515",
+      "folder": "Dell-G15-5515",
+      "version": "1.0.8"
+    }
+  ]
+}
