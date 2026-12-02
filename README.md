@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Dell G15 5515** — [EFI Download](https://github.com/ocboot/Dell-Laptop-Hackintosh-EFI/releases/download/latest/Dell-G15-5515-EFI.7z) · [Details](https://ocboot.com/dell-g15-5515-efi/)
+- **Dell G15 5515** — [EFI Download](https://github.com/ocboot/Dell-Laptop-Hackintosh-EFI/releases/download/latest/Dell-G15-5515-EFI.7z) · [Details](https://ocboot.com/dell-g15-5515-hackintosh-efi/)
 
 ## Installation Guide
 
